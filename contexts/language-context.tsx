@@ -39,7 +39,7 @@ const translations: Record<Language, Record<string, string>> = {
     // About Section
     "about.title": "À propos de moi",
     "about.p1":
-      "Intégrateur de Solutions Open Source et Développeur Web full-stack autodidacte et engagé, avec plus de 2 ans d'expérience dans la conception de solutions sur mesure et l'intégration de plateformes open source (CMS, CRM, outils collaboratifs).",
+      "Intégrateur de Solutions Open Source et Développeur Web full-stack autodidacte et engagé, avec plus de 3 ans d'expérience dans la conception de solutions sur mesure et l'intégration de plateformes open source (CMS, CRM, outils collaboratifs).",
     "about.p2":
       "Depuis que j\'ai découvert la programmation, un univers s\'est ouvert à moi. Le développement web, en particulier, est devenu bien plus qu\'un domaine technique : c\'est une véritable passion, un art mêlant créativité, logique et innovation. Depuis, je n\'ai cessé d'apprendre et de faire évoluer mes compétences pour rester à la pointe du développement web. Je crois en l\'écriture de code propre et maintenable et en la création d\'expériences utilisateur intuitives.",
     "about.p3":
@@ -221,7 +221,7 @@ const translations: Record<Language, Record<string, string>> = {
    // About Section
    "about.title": "About Me",
     "about.p1":
-      "Open Source Solutions Integrator and self-taught Full-Stack Web Developer with over 2 years of experience in designing custom solutions and integrating open source platforms (CMS, CRM, collaboration tools).",
+      "Open Source Solutions Integrator and self-taught Full-Stack Web Developer with over 3 years of experience in designing custom solutions and integrating open source platforms (CMS, CRM, collaboration tools).",
    "about.p2":
      "Since I discovered programming, a whole new world opened up to me. Web development, in particular, became more than just a technical field: it became a real passion, an art combining creativity, logic, and innovation. Since then, I've never stopped learning and evolving my skills to stay at the forefront of web development. I believe in writing clean, maintainable code and creating intuitive user experiences.",
    "about.p3":
