@@ -38,6 +38,11 @@ export function SkillsSection() {
       items: ["Figma", "Adobe XD", "UI/UX Design", "Dribbble"],
     },
     {
+      category: "Application Mobile",
+      icon: <Layers className="h-6 w-6 sm:h-7 sm:w-7 md:h-8 md:w-8" />,
+      items: ["React Native", "Kotlin", "Flutter"],
+    },
+    {
       category: "Other",
       icon: <Globe className="h-6 w-6 sm:h-7 sm:w-7 md:h-8 md:w-8" />,
       items: ["SEO", "Performance Optimization", "Agile Methodology"],
