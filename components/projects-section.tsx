@@ -21,7 +21,6 @@ export function ProjectsSection() {
   descriptionKey: "Fanfare Céleste La Trompette de Dieu de l'Atlantique, une fanfare au service de Dieu et de la communauté chrétienne",
   image: "/img/fctd.png?height=300&width=600",
   liveUrl: "https://fctda.tdscloud.cloud/",
-  githubUrl: "https://github.com/chrislove-josue/fanfare-celeste",
 },
  
   {
@@ -29,7 +28,6 @@ export function ProjectsSection() {
   descriptionKey: "La plateforme qui rassemble hôtels, résidences, villas et salles de fête du Bénin, pour préparer votre séjour en toute confiance.",
   image: "/img/hb.png?height=300&width=600",
   liveUrl: "https://hb.tdscloud.cloud/",
-  githubUrl: "https://github.com/chrislove-josue/hotels-benin-new",
 },
     
    {
@@ -58,7 +56,6 @@ export function ProjectsSection() {
       descriptionKey: "Application de jeux de mémoire et de devinette de nombre caché pour tester vos compétences cognitives et votre capacité à résoudre des énigmes.",
       image: "/img/memory.png?height=300&width=600",
       liveUrl: "https://club-1778796717158.web.app/",
-      githubUrl: "https://github.com/chrislove-josue/mon_app",
     },
     //{
     //  titleKey: "Nextmux Devis",
@@ -79,14 +76,12 @@ export function ProjectsSection() {
       descriptionKey: "Solution de géolocalisation et de protection d'appareils électroniques. Localisez, protégez et récupérez vos appareils.",
       image: "/img/fmd.png?height=300&width=600",
       liveUrl: "https://fmd.tdscloud.cloud/",
-      githubUrl: "https://github.com/chrislove-josue/Find-My-Device",
     },
     {
       titleKey: "GPI GBEWA",
       descriptionKey: "Logiciel d'administration des activités internes du projet Gbewa",
       image: "/img/gbewa.png?height=300&width=600",
-      liveUrl: "https://fmd.tdscloud.cloud/",
-    },
+      liveUrl: "https://www.figma.com/proto/4bikdh7fGsojlI9mDMlDBs/Gbewa?node-id=4-27&starting-point-node-id=4%3A27",},
     {
       titleKey: "Asebat",
       descriptionKey: "Boutique de vente des matériaux de construction",
@@ -113,7 +108,6 @@ export function ProjectsSection() {
       descriptionKey: "Une plateforme d'organisation des événements sportifs",
       image: "/img/logo.svg?height=300&width=600",
       liveUrl: "https://www.figma.com/proto/yuygQQTPIW7p6tvzdMDdpq/PREMIER-CLASS-SOCCER?node-id=6533-21569&t=8A7zxoPjMNlzYgN2-0&scaling=min-zoom&content-scaling=fixed&page-id=429%3A8295&starting-point-node-id=6533%3A21569&show-proto-sidebar=1",
-      githubUrl: "https://github.com/ProjetsNextmux/Front-Premier-Class-Soccer.git",
 
     },
     {
