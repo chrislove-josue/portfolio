@@ -164,7 +164,7 @@ const translations: Record<Language, Record<string, string>> = {
     // About Section
     "about.title": "Mɛ̌ un ka nyí?",
     "about.p1":
-      "Intégrateur de Solutions Open Source kpo Développeur Web full-stack autodidacte bo ɖò azɔ̌ ɖò xwè 2+ mɛ é, ɖò agbesunya sín nǔɖiɖó e mɛ́ lɛ kpo platforme open source (CMS, CRM, nuwiki azɔ̌ tɔn) kplé kpo.",
+      "Intégrateur de Solutions Open Source kpo Développeur Web full-stack autodidacte bo ɖò azɔ̌ ɖò xwè 3+ mɛ é, ɖò agbesunya sín nǔɖiɖó e mɛ́ lɛ kpo platforme open source (CMS, CRM, nuwiki azɔ̌ tɔn) kplé kpo.",
     "about.p2": "Sín hwenu e un mɔ tutoblonunu ɔ é ɔ, gbɛ̀ ɔ bǐ wɛ hun nú mì. Web developpement, ɖò taji ɔ, ko huzu nǔ hú nǔnywɛ xwitixwiti sín azɔ̌ ɖé: é nyí wanyiyi nǔgbo ɖé, nǔnywɛ xwitixwiti sín nǔ e nɔ xò nǔɖiɖó, linlin kpo nǔ yɔyɔ̌wiwa kpo kplé é. Sín hwenɛnu ɔ, un kpó ɖò nǔ kplɔ́n wɛ bo ɖò nǔwukpikpé ce lɛ jlaɖó wɛ bo na dó sixu nɔ nukɔn ɖò tɛn ɛntɛnɛti tɔn lɛ ɖiɖó ɖ’ayǐ mɛ. Un ɖi nǔ nú azɔ̌ e mɛ́, bɔ è sixu hɛn ɖ’ayǐ é kpo nǔ e mɛ e nɔ zán lɛ é nɔ mɔ nǔ jɛ wu lɛ é ɖiɖó kpo.",
     "about.p3": "Hwenu e un ma nɔ blo azɔ̌ internet tɔn ǎ, un nɔ yi zɔn, un nɔ xa wema alǒ un nɔ ɖa nǔ.",
     "about.resume": "Wema azɔ̌ ce tɔn",
@@ -346,7 +346,7 @@ const translations: Record<Language, Record<string, string>> = {
     // About Section
     "about.title": "Sobre Mí",
     "about.p1":
-      "Integrador de Soluciones Open Source y Desarrollador Web full-stack autodidacta y dedicado, con más de 2 años de experiencia en el diseño de soluciones a medida y la integración de plataformas open source (CMS, CRM, herramientas colaborativas).",
+      "Integrador de Soluciones Open Source y Desarrollador Web full-stack autodidacta y dedicado, con más de 3 años de experiencia en el diseño de soluciones a medida y la integración de plataformas open source (CMS, CRM, herramientas colaborativas).",
     "about.p2":
       "Desde que descubrí la programación, se abrió un mundo completamente nuevo para mí. El desarrollo web, en particular, se convirtió en algo más que un campo técnico: se convirtió en una verdadera pasión, un arte que combina creatividad, lógica e innovación. Desde entonces, nunca he dejado de aprender y evolucionar mis habilidades para mantenerme a la vanguardia del desarrollo web. Creo en escribir código limpio y mantenible y en crear experiencias de usuario intuitivas.",
     "about.p3":
@@ -411,7 +411,7 @@ const translations: Record<Language, Record<string, string>> = {
         // About Section
         "about.title": "Sobre Mim",
         "about.p1":
-          "Integrador de Soluções Open Source e Desenvolvedor Web full-stack autodidata e dedicado, com mais de 2 anos de experiência na concepção de soluções personalizadas e na integração de plataformas open source (CMS, CRM, ferramentas colaborativas).",
+          "Integrador de Soluções Open Source e Desenvolvedor Web full-stack autodidata e dedicado, com mais de 3 anos de experiência na concepção de soluções personalizadas e na integração de plataformas open source (CMS, CRM, ferramentas colaborativas).",
         "about.p2":
           "Desde que descobri a programação, um mundo completamente novo se abriu para mim. O desenvolvimento web, em particular, se tornou mais do que apenas uma área técnica: se tornou uma verdadeira paixão, uma arte que mistura criatividade, lógica e inovação. Desde então, nunca parei de aprender e evoluir minhas habilidades para me manter na vanguarda do desenvolvimento web. Acredito em escrever código limpo e sustentável e em criar experiências de usuário intuitivas.",
         "about.p3":
