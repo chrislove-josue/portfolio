@@ -79,17 +79,17 @@ export function ProjectsSection() {
 
    // },
     {
+      titleKey: "Find My Device (Excercice de fin d'apprentissage)",
+      descriptionKey: "Solution de géolocalisation et de protection d'appareils électroniques. Localisez, protégez et récupérez vos appareils.",
+      image: "/img/fmd.png?height=300&width=600",
+      //liveUrl: "https://fmd.tdscloud.cloud/",
+    },
+    {
       titleKey: "Eazzy Lotto",
       descriptionKey: "Une plateforme de prédiction de combinaisons gagnantes de lotterie.",
       image: "/img/eazyloto.png?height=300&width=600",
       liveUrl: "https://www.figma.com/proto/4bikdh7fGsojlI9mDMlDBs/Eazzylotto?node-id=4-27&starting-point-node-id=4%3A27",
 
-    },
-    {
-      titleKey: "Find My Device (Excercice de fin d'apprentissage)",
-      descriptionKey: "Solution de géolocalisation et de protection d'appareils électroniques. Localisez, protégez et récupérez vos appareils.",
-      image: "/img/fmd.png?height=300&width=600",
-      liveUrl: "https://fmd.tdscloud.cloud/",
     },
     {
       titleKey: "GPI GBEWA",
