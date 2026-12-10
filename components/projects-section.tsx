@@ -49,7 +49,6 @@ export function ProjectsSection() {
   descriptionKey: "Création d'avatar pour la Conférence des merveilles de la Rhapsodie des Réalités.",
   image: "/img/flyer.jpg?height=300&width=600",
   liveUrl: "https://avatar-conf-merveilles.vercel.app",
-  githubUrl: "https://github.com/chrislove-josue/CE_BENIN_REP",
 },
   {
   titleKey: "ONG TAUF",
