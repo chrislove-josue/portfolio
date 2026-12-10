@@ -34,7 +34,7 @@ export function ProjectsSection() {
   titleKey: " Fanfare Céleste La Trompette de Dieu de l'Atlantique",
   descriptionKey: "Fanfare Céleste La Trompette de Dieu de l'Atlantique, une fanfare au service de Dieu et de la communauté chrétienne",
   image: "/img/fctd.png?height=300&width=600",
-  liveUrl: "https://fctda.tdscloud.cloud/",
+  //liveUrl: "https://fctda.tdscloud.cloud/",
 },
  
   {
@@ -49,12 +49,13 @@ export function ProjectsSection() {
   descriptionKey: "Création d'avatar pour la Conférence des merveilles de la Rhapsodie des Réalités.",
   image: "/img/flyer.jpg?height=300&width=600",
   liveUrl: "https://avatar-conf-merveilles.vercel.app",
+  //githubUrl: "https://github.com/chrislove-josue/CE_BENIN_REP",
 },
   {
   titleKey: "ONG TAUF",
   descriptionKey: "L'ONG TAUF est une organisation non gouvernementale béninoise dédiée à la promotion des sciences et des mathématiques et à l'éducation des jeunes, notamment à travers la Dictée PGL Bénin, le Test TAUF et des formations à forte valeur ajoutée.",
   image: "/img/ong_tauf.jpg?height=300&width=600",
-  githubUrl: "https://github.com/chrislove-josue/tauf_ong",
+  //githubUrl: "https://github.com/chrislove-josue/tauf_ong",
 }, 
     
    {
