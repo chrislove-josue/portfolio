@@ -79,7 +79,7 @@ export function ProjectsSection() {
 
    // },
     {
-      titleKey: "Find My Device (Excercice de fin d'apprentissage)",
+      titleKey: "Find My Device",
       descriptionKey: "Solution de géolocalisation et de protection d'appareils électroniques. Localisez, protégez et récupérez vos appareils.",
       image: "/img/fmd.png?height=300&width=600",
       //liveUrl: "https://fmd.tdscloud.cloud/",
