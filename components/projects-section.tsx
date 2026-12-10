@@ -26,8 +26,8 @@ export function ProjectsSection() {
  {
   titleKey: "NIC Bénin",
   descriptionKey: "Registre officiel du domaine national .bj, géré par JENY SAS sur délégation de NIC BJ",
-  image: "/img/nic-benin.png?height=300&width=600",
-  liveUrl: "https://nic-benin.bj/",
+  image: "/img/nicbj.png?height=300&width=600",
+  liveUrl: "https://nic.bj/",
 },
  
  {
