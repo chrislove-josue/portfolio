@@ -17,6 +17,20 @@ export function ProjectsSection() {
   const projects = [
        
    {
+  titleKey: "Jeny SAS",
+  descriptionKey: "Opérateur global de télécommunications, agréé ARCEP Bénin depuis 2015. Nous connectons particuliers et entreprises sur l'ensemble du territoire, des grandes villes aux zones les plus éloignées.",
+  image: "/img/jeny-sas.png?height=300&width=600",
+  liveUrl: "https://jenysas.bj/",
+},
+ 
+ {
+  titleKey: "NIC Bénin",
+  descriptionKey: "Registre officiel du domaine national .bj, géré par JENY SAS sur délégation de NIC BJ",
+  image: "/img/nic-benin.png?height=300&width=600",
+  liveUrl: "https://nic-benin.bj/",
+},
+ 
+ {
   titleKey: " Fanfare Céleste La Trompette de Dieu de l'Atlantique",
   descriptionKey: "Fanfare Céleste La Trompette de Dieu de l'Atlantique, une fanfare au service de Dieu et de la communauté chrétienne",
   image: "/img/fctd.png?height=300&width=600",
