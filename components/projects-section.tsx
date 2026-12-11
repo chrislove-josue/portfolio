@@ -17,14 +17,14 @@ export function ProjectsSection() {
   const projects = [
        
    {
-  titleKey: "Jeny SAS",
+  titleKey: "Refonte du site de Jeny SAS",
   descriptionKey: "Opérateur global de télécommunications, agréé ARCEP Bénin depuis 2015. Nous connectons particuliers et entreprises sur l'ensemble du territoire, des grandes villes aux zones les plus éloignées.",
   image: "/img/jeny-sas.png?height=300&width=600",
   liveUrl: "https://jenysas.bj/",
 },
  
  {
-  titleKey: "NIC Bénin",
+  titleKey: "Refonte du site de NIC Bénin",
   descriptionKey: "Registre officiel du domaine national .bj, géré par JENY SAS sur délégation de NIC BJ",
   image: "/img/nicbj.png?height=300&width=600",
   liveUrl: "https://nic.bj/",
