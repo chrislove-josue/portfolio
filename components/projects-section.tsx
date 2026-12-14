@@ -29,7 +29,15 @@ export function ProjectsSection() {
   image: "/img/nicbj.png?height=300&width=600",
   liveUrl: "https://nic.bj/",
 },
+
  
+ {
+  titleKey: "Le site de ONG TAUF",
+  descriptionKey: "L'ONG TAUF est une organisation non gouvernementale béninoise dédiée à la promotion des sciences et des mathématiques et à l'éducation des jeunes, notamment à travers la Dictée PGL Bénin, le Test TAUF et des formations à forte valeur ajoutée.",
+  image: "/img/nicbj.png?height=300&width=600",
+  liveUrl: "https://ong-tauf-benin.bj",
+},
+
  {
   titleKey: " Fanfare Céleste La Trompette de Dieu de l'Atlantique",
   descriptionKey: "Fanfare Céleste La Trompette de Dieu de l'Atlantique, une fanfare au service de Dieu et de la communauté chrétienne",
