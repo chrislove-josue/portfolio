@@ -59,13 +59,7 @@ export function ProjectsSection() {
   liveUrl: "https://avatar-conf-merveilles.vercel.app",
   //githubUrl: "https://github.com/chrislove-josue/CE_BENIN_REP",
 },
-  {
-  titleKey: "ONG TAUF",
-  descriptionKey: "L'ONG TAUF est une organisation non gouvernementale béninoise dédiée à la promotion des sciences et des mathématiques et à l'éducation des jeunes, notamment à travers la Dictée PGL Bénin, le Test TAUF et des formations à forte valeur ajoutée.",
-  image: "/img/ong_tauf.jpg?height=300&width=600",
-  //githubUrl: "https://github.com/chrislove-josue/tauf_ong",
-}, 
-    
+      
    {
   titleKey: "AMAZING GROUP",
   descriptionKey: "Agence spécialisée en communication et projets : créativité, construction, transport, promotion et résultats.",
