@@ -34,7 +34,7 @@ export function ProjectsSection() {
  {
   titleKey: "Le site de ONG TAUF",
   descriptionKey: "L'ONG TAUF est une organisation non gouvernementale béninoise dédiée à la promotion des sciences et des mathématiques et à l'éducation des jeunes, notamment à travers la Dictée PGL Bénin, le Test TAUF et des formations à forte valeur ajoutée.",
-  image: "/img/taufm.png?height=300&width=600",
+  image: "/img/tauf.png?height=300&width=600",
   liveUrl: "https://ong-tauf-benin.bj",
 },
 
