@@ -47,8 +47,8 @@ export function ProjectsSection() {
  
  {
   titleKey: "Migration site de TechonoData",
-  descriptionKey: "Fanfare Céleste La Trompette de Dieu de l'Atlantique, une fanfare au service de Dieu et de la communauté chrétienne",
-  image: "/img/fctd.png?height=300&width=600",
+  descriptionKey: "Site Vitrine de TechnoData Africa, une entreprise spécialisée dans le développement de solutions numériques et technologiques pour les entreprises et les particuliers.",
+  image: "/img/technodata.png?height=300&width=600",
   liveUrl: "https://fctda.tdscloud.cloud/",
 },
 
