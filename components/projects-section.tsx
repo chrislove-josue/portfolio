@@ -49,7 +49,7 @@ export function ProjectsSection() {
   titleKey: "Migration site de TechonoData",
   descriptionKey: "Site Vitrine de TechnoData Africa, une entreprise spécialisée dans le développement de solutions numériques et technologiques pour les entreprises et les particuliers.",
   image: "/img/technodata.png?height=300&width=600",
-  liveUrl: "https://fctda.tdscloud.cloud/",
+  liveUrl: "https://technodata.africa/",
 },
 
   {
