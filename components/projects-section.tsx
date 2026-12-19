@@ -42,9 +42,11 @@ export function ProjectsSection() {
   titleKey: " Fanfare Céleste La Trompette de Dieu de l'Atlantique",
   descriptionKey: "Fanfare Céleste La Trompette de Dieu de l'Atlantique, une fanfare au service de Dieu et de la communauté chrétienne",
   image: "/img/fctd.png?height=300&width=600",
-  //liveUrl: "https://fctda.tdscloud.cloud/",
+  liveUrl: "https://fctda.tdscloud.cloud/",
 },
  
+
+
   {
   titleKey: "Hôtels Bénin",
   descriptionKey: "La plateforme qui rassemble hôtels, résidences, villas et salles de fête du Bénin, pour préparer votre séjour en toute confiance.",
@@ -60,12 +62,12 @@ export function ProjectsSection() {
   //githubUrl: "https://github.com/chrislove-josue/CE_BENIN_REP",
 },
       
-   {
-  titleKey: "AMAZING GROUP",
-  descriptionKey: "Agence spécialisée en communication et projets : créativité, construction, transport, promotion et résultats.",
-  image: "/img/amazing-group.png?height=300&width=600",
-  githubUrl: "https://github.com/chrislove-josue/amazing-group",
-},
+ //  {
+ // titleKey: "AMAZING GROUP",
+ // descriptionKey: "Agence spécialisée en communication et projets : créativité, construction, transport, promotion et résultats.",
+//  image: "/img/amazing-group.png?height=300&width=600",
+ // githubUrl: "https://github.com/chrislove-josue/amazing-group",
+//},
 
     {
       titleKey: "Application de jeux (jeu de mémoire et de devinette de nombre caché)",
