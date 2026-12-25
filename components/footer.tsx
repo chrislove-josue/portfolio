@@ -23,7 +23,7 @@ export function Footer() {
         </div>
         <div className="flex gap-4">
           <Link
-            href="https://github.com/chrislove-nestor"
+            href="https://github.com/chrislove-josue"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-500 hover:text-primary dark:text-gray-400 transition-all duration-300 hover:scale-125"
