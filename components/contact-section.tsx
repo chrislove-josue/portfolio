@@ -106,8 +106,8 @@ export function ContactSection() {
     {
       icon: <Phone className="h-5 w-5 sm:h-6 sm:w-6" />,
       title: "Téléphone",
-      value: "+22998123353",
-      link: "tel:+22998123353",
+      value: "+2290198123353",
+      link: "tel:+2290198123353",
     },
     {
       icon: <MapPin className="h-5 w-5 sm:h-6 sm:w-6" />,
